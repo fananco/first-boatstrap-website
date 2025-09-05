@@ -1,0 +1,40 @@
+.content:hover{
+    background: rgb(228, 224, 224);
+}
+
+.m{
+    border-radius: 50px;
+}
+
+.mm{
+    border-radius: 50%;
+}
+
+
+
+@media (max-width: 600px) {
+    section {
+      height: auto !important;   /* خلى الارتفاع تلقائي حسب المحتوى */
+      padding: 20px 10px;        /* مسافات مريحة */
+    }
+  
+    .content {
+      width: 100% !important;    /* الكارد يبقى بعرض الشاشة */
+      margin: 10px 0 !important; /* مسافة بين الكروت */
+    }
+  
+    .s2 {
+      flex-direction: column;    /* الصورة والنص تحت بعض */
+      text-align: center;
+    }
+  
+    .s2 img {
+      width: 100%;
+      height: auto;
+      padding: 0;
+      margin-bottom: 15px;
+    }
+
+    
+  }
+  
